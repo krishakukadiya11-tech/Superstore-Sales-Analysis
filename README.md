@@ -134,7 +134,7 @@ you have permission to share.
 
 ## 🎥 Project Presentation Video
 
-**Presentation video:** *https://drive.google.com/file/d/12irKxsj1iA0L0bQ4WSsFwnjHWIOlxjBw/view?usp=drive_link*
+**Presentation video:*https://drive.google.com/file/d/1GejT1TBWiWlAh1RUlob1DrEJnZ-pNG6l/view?usp=drive_link*
 
 The submitted `recoding.isrp` file is an iTop Screen Recorder project
 file. It refers to a source recording named `20261201_144820.mp4`; the
